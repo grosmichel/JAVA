@@ -1,4 +1,4 @@
-package polymorphism;
+package c02.Polymorphism;
 
 class SuperClass {
     String x = "super";
@@ -24,7 +24,7 @@ class SubClass extends SuperClass {
     }
 }
 
-class MemberBindingTest {
+public class MemberBindingTest {
 
     public static void main(String[] args) {
         SubClass subClass = new SubClass();

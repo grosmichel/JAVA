@@ -1,4 +1,4 @@
-package polymorphism;
+package c02.Polymorphism;
 
 import java.util.Arrays;
 
