@@ -1,4 +1,4 @@
-package generic;
+package c04.generic;
 
 public class Generic<T> {
     private T some;
