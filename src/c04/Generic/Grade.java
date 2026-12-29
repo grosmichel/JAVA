@@ -1,4 +1,4 @@
-package c04.generic;
+package c04.Generic;
 
 public enum Grade {
     SALES, NORMAL
